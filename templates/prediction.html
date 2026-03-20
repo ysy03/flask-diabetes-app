@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% import "bootstrap5/form.html" as wtf %}
+
+{% block content %}
+    <div class="content">
+        <div class="page-header">
+            <h1>fill in the data</h1>
+            {{wtf.render_form(form)}}
+        </div>
+    </div>
+{% endblock %}
